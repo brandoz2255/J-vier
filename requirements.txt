@@ -1,0 +1,35 @@
+# Agent Orchestrator TUI Requirements
+
+# ============================================
+# TUI Framework
+# ============================================
+textual>=0.47.0
+rich>=13.7.0
+
+# ============================================
+# AI Providers
+# ============================================
+aiohttp>=3.9.0          # Async HTTP for all providers
+openai>=1.12.0          # OpenAI-compatible API (DeepSeek via OpenRouter)
+google-generativeai>=0.3.0  # Gemini direct API
+
+# ============================================
+# RAG / Vector Database
+# ============================================
+pgvector>=0.2.0
+psycopg[binary]>=3.1.0  # Postgres driver (async support)
+sentence-transformers>=2.2.0  # Embeddings
+
+# ============================================
+# Core Dependencies
+# ============================================
+python-dotenv>=1.0.0    # Environment variables
+psutil>=5.9.0           # System/memory monitoring
+
+# ============================================
+# Development (optional)
+# ============================================
+# pytest>=8.0.0
+# pytest-asyncio>=0.23.0
+# mypy>=1.8.0
+# ruff>=0.2.0

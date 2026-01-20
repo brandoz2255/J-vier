@@ -1,0 +1,200 @@
+/* Agent Orchestrator TUI Styles */
+
+Screen {
+    layout: grid;
+    grid-size: 3 4;
+    grid-columns: 1fr 2fr 1fr;
+    grid-rows: auto 1fr 1fr auto;
+    background: $surface;
+}
+
+/* Header spans full width */
+Header {
+    column-span: 3;
+    background: $primary-darken-3;
+}
+
+/* Left panel - File tree */
+#files-panel {
+    row-span: 2;
+    border: solid $primary;
+    border-title-color: $primary;
+    padding: 0 1;
+    height: 100%;
+    overflow-y: auto;
+}
+
+#files-panel > Static {
+    height: auto;
+}
+
+/* Middle panel - Code editor */
+#editor-panel {
+    row-span: 2;
+    border: solid $secondary;
+    border-title-color: $secondary;
+    padding: 0 1;
+    height: 100%;
+    overflow-y: auto;
+}
+
+/* Right top - Agent graph */
+#agents-panel {
+    border: solid $accent;
+    border-title-color: $accent;
+    padding: 0 1;
+    height: 100%;
+    overflow-y: auto;
+}
+
+/* Right bottom - Terminal log */
+#terminal-panel {
+    border: solid $warning;
+    border-title-color: $warning;
+    padding: 0 1;
+    height: 100%;
+    overflow-y: auto;
+}
+
+#terminal-panel RichLog {
+    height: 100%;
+    scrollbar-gutter: stable;
+}
+
+/* Bottom - Input prompt */
+#prompt-panel {
+    column-span: 3;
+    height: 5;
+    border: solid $success;
+    border-title-color: $success;
+    padding: 0 1;
+}
+
+#prompt-container {
+    width: 100%;
+    height: 100%;
+    align-vertical: middle;
+}
+
+#model-selector {
+    width: 30;
+    margin-right: 1;
+}
+
+#prompt-input {
+    width: 1fr;
+    height: 3;
+}
+
+/* Footer */
+Footer {
+    column-span: 3;
+    background: $primary-darken-3;
+}
+
+/* Scrollbar styling (Textual native) */
+Scrollbar {
+    width: 1;
+}
+
+/* Focus styling */
+*:focus {
+    border: double $accent;
+}
+
+/* Panel titles */
+.panel-title {
+    text-style: bold;
+    color: $text;
+    padding: 0 1;
+    margin-bottom: 1;
+}
+
+/* Status indicators */
+.status-active {
+    color: $success;
+}
+
+.status-idle {
+    color: $text-muted;
+}
+
+.status-error {
+    color: $error;
+}
+
+/* Code streaming cursor */
+.streaming-cursor {
+    background: $accent;
+    color: $surface;
+}
+
+/* File tree new file highlight */
+.file-new {
+    color: $success;
+    text-style: bold;
+}
+
+.file-modified {
+    color: $warning;
+}
+
+.file-deleted {
+    color: $error;
+    text-style: strike;
+}
+
+/* Agent status cards */
+.agent-card {
+    margin: 1 0;
+    padding: 1;
+    border: round $primary;
+}
+
+.agent-card-active {
+    border: double $success;
+    background: $success 10%;
+}
+
+/* Progress bars */
+.progress-bar {
+    height: 1;
+    margin: 0 1;
+}
+
+/* Cost display */
+.cost-display {
+    color: $warning;
+    text-style: bold;
+}
+
+/* Token count */
+.token-count {
+    color: $secondary;
+}
+
+/* Input styling */
+Input {
+    border: tall $primary;
+}
+
+Input:focus {
+    border: tall $accent;
+}
+
+/* Static text */
+Static {
+    height: auto;
+}
+
+/* Log styling */
+RichLog {
+    background: $surface;
+    scrollbar-gutter: stable;
+}
+
+/* Code editor */
+CodeEditor {
+    height: 100%;
+    overflow-y: auto;
+}
